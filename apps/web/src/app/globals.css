@@ -1,0 +1,186 @@
+@import "tailwindcss";
+@source "../../../../packages/ui/src";
+
+/* ==========================================================================
+   ASR Choyxonasi — «Zamonaviy Milliy Minimalizm» Design System Tokens
+   Hamma brend ranglari, shriftlar, 8px grid, radius, soya va motion tokenlari
+   bitta joyda (CSS variables) — brend kelganda bir martada almashtiriladi.
+   ========================================================================== */
+
+:root {
+  color-scheme: light;
+
+  /* --- Typography --- */
+  --token-font-display: "Playfair Display", Georgia, "Times New Roman", serif;
+  --token-font-sans: "Manrope", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  /* --- Brand & Surface Palette (Light: Qaymoqrang + Chuqur Zumrad-Yashil + Mis-Oltin) --- */
+  --token-bg: #faf7f2;
+  --token-fg: #1b1a17;
+  --token-card: #ffffff;
+  --token-card-fg: #1b1a17;
+  --token-primary: #1e4d3b;
+  --token-primary-hover: #163b2d;
+  --token-primary-fg: #faf7f2;
+  --token-secondary: #efe9de;
+  --token-secondary-fg: #24211b;
+  --token-accent: #c98a3e;
+  --token-accent-text: #8c5312;
+  --token-accent-fg: #ffffff;
+  --token-muted: #f2ede4;
+  --token-muted-fg: #554f46;
+  --token-border: #dfd6c4;
+  --token-destructive: #b42318;
+  --token-destructive-fg: #ffffff;
+  --token-success: #166534;
+  --token-warning: #a16207;
+
+  /* --- 8px Grid Spacing Scale --- */
+  --token-space-1: 0.5rem; /* 8px */
+  --token-space-2: 1rem; /* 16px */
+  --token-space-3: 1.5rem; /* 24px */
+  --token-space-4: 2rem; /* 32px */
+  --token-space-6: 3rem; /* 48px */
+
+  /* --- Radius Scale --- */
+  --token-radius-sm: 0.5rem; /* 8px */
+  --token-radius-md: 0.75rem; /* 12px */
+  --token-radius-lg: 1rem; /* 16px */
+  --token-radius-xl: 1.5rem; /* 24px */
+
+  /* --- Elevation / Shadow Scale --- */
+  --token-shadow-sm: 0 1px 2px rgba(27, 26, 23, 0.05);
+  --token-shadow-md: 0 6px 20px -4px rgba(30, 77, 59, 0.08), 0 2px 6px rgba(27, 26, 23, 0.04);
+  --token-shadow-lg: 0 16px 36px -8px rgba(30, 77, 59, 0.14), 0 4px 12px rgba(27, 26, 23, 0.06);
+
+  /* --- Motion Tokens (200ms - 350ms) --- */
+  --token-duration-fast: 200ms;
+  --token-duration-normal: 260ms;
+  --token-duration-slow: 350ms;
+  --token-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* --- Subtle National Geometric Watermark --- */
+  --token-pattern-color: rgba(30, 77, 59, 0.05);
+
+  /* --- Telegram Mini-App Safe Areas --- */
+  --tg-safe-top: env(safe-area-inset-top, 0px);
+  --tg-safe-bottom: env(safe-area-inset-bottom, 0px);
+  --tg-safe-left: env(safe-area-inset-left, 0px);
+  --tg-safe-right: env(safe-area-inset-right, 0px);
+}
+
+[data-theme="dark"],
+.dark {
+  color-scheme: dark;
+
+  --token-bg: #101915;
+  --token-fg: #f5f1e8;
+  --token-card: #16231e;
+  --token-card-fg: #f5f1e8;
+  --token-primary: #3b8d6e;
+  --token-primary-hover: #49a180;
+  --token-primary-fg: #0b1410;
+  --token-secondary: #22332c;
+  --token-secondary-fg: #ebe5d8;
+  --token-accent: #d99b52;
+  --token-accent-text: #eab36e;
+  --token-accent-fg: #14110c;
+  --token-muted: #1b2b25;
+  --token-muted-fg: #c2bab0;
+  --token-border: #2c4138;
+  --token-destructive: #f04438;
+  --token-destructive-fg: #ffffff;
+  --token-success: #4ade80;
+  --token-warning: #facc15;
+  --token-shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.3);
+  --token-shadow-md: 0 8px 24px -4px rgba(0, 0, 0, 0.45);
+  --token-shadow-lg: 0 20px 40px -8px rgba(0, 0, 0, 0.6);
+  --token-pattern-color: rgba(217, 155, 82, 0.06);
+}
+
+@theme {
+  --color-background: var(--venue-surface, var(--token-bg));
+  --color-foreground: var(--token-fg);
+  --color-card: var(--token-card);
+  --color-card-foreground: var(--token-card-fg);
+  --color-primary: var(--venue-primary, var(--token-primary));
+  --color-primary-foreground: var(--token-primary-fg);
+  --color-secondary: var(--token-secondary);
+  --color-secondary-foreground: var(--token-secondary-fg);
+  --color-accent: var(--venue-accent, var(--token-accent));
+  --color-accent-foreground: var(--token-accent-fg);
+  --color-muted: var(--token-muted);
+  --color-muted-foreground: var(--token-muted-fg);
+  --color-border: var(--token-border);
+  --color-destructive: var(--token-destructive);
+  --color-destructive-foreground: var(--token-destructive-fg);
+
+  --font-serif: var(--token-font-display);
+  --font-sans: var(--token-font-sans);
+
+  --radius-sm: var(--token-radius-sm);
+  --radius-md: var(--token-radius-md);
+  --radius-lg: var(--token-radius-lg);
+  --radius-xl: var(--token-radius-xl);
+
+  --shadow-sm: var(--token-shadow-sm);
+  --shadow-md: var(--token-shadow-md);
+  --shadow-lg: var(--token-shadow-lg);
+}
+
+@layer base {
+  html,
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--token-font-sans);
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+    padding-top: var(--tg-safe-top);
+    padding-bottom: var(--tg-safe-bottom);
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: var(--token-font-display);
+    letter-spacing: -0.015em;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+  }
+}
+
+/* Subtle Girih / National geometric pattern background (airy & non-intrusive) */
+.bg-milliy-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%231E4D3B' stroke-opacity='0.06' stroke-width='1'%3E%3Cpath d='M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 64px;
+}
+
+[data-theme="dark"] .bg-milliy-pattern,
+.dark .bg-milliy-pattern {
+  background-image: url("data:image/svg+xml,%3Csvg width='64' height='64' viewBox='0 0 64 64' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D99B52' stroke-opacity='0.07' stroke-width='1'%3E%3Cpath d='M32 4 L40 24 L60 32 L40 40 L32 60 L24 40 L4 32 L24 24 Z'/%3E%3Ccircle cx='32' cy='32' r='6'/%3E%3C/g%3E%3C/svg%3E");
+}
+
+/* Print stylesheet for Menu & printable pages */
+@media print {
+  header,
+  footer,
+  nav,
+  .no-print {
+    display: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-size: 11pt;
+  }
+
+  .print-avoid-break {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+}

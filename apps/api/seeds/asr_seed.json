@@ -1,0 +1,1579 @@
+{
+  "_meta": {
+    "source": "https://sites.google.com/view/asr-choyxonasi/asosiy",
+    "notes": [
+      "Narxlar so'mda (price_uzs). DBga yozishda tiyinga o'tkazing: x100.",
+      "null = ma'lumot hali yo'q, false emas.",
+      "name_ru va tavsiflar keyin to'ldiriladi (xonalar uchun saytda ruscha matn bor).",
+      "needs_review belgili qatorlarni egasi bilan tasdiqlang."
+    ]
+  },
+  "venue_settings": {
+    "name": "ASR Choyxonasi",
+    "slogan_uz": "Osh bir bahona, diydor g'animat!",
+    "timezone": "Asia/Tashkent",
+    "work_start": "07:00",
+    "work_end": "23:00",
+    "work_days": "daily",
+    "currency": "UZS",
+    "phones": [
+      "+998954020002",
+      "+998885950002"
+    ],
+    "instagram": "https://www.instagram.com/asrchayxana_official/",
+    "telegram": [
+      "https://t.me/ASRchoyxonasi",
+      "https://t.me/ASRchoyxona0002"
+    ],
+    "coordinates": {
+      "lat": 40.506039,
+      "lng": 71.050888
+    },
+    "languages": [
+      "uz",
+      "ru",
+      "en"
+    ],
+    "deposit_required": false,
+    "deposit_percent": 0,
+    "cancellation_policy": null,
+    "buffer_minutes": null,
+    "payment_methods": [
+      "cash",
+      "card_terminal",
+      "click_pass",
+      "card_transfer"
+    ],
+    "staff_count": null
+  },
+  "parking": [
+    {
+      "type": "paid",
+      "capacity": 40,
+      "price_per_hour_uzs": 5000,
+      "location_uz": "Pullik avtoturargoh"
+    },
+    {
+      "type": "free",
+      "capacity": 15,
+      "price_per_hour_uzs": 0,
+      "location_uz": "Choyxonaning old qismida"
+    },
+    {
+      "type": "free",
+      "capacity": 30,
+      "price_per_hour_uzs": 0,
+      "location_uz": "Savdo majmuasi tomonida"
+    }
+  ],
+  "rooms": [
+    {
+      "code": "room-1",
+      "name_uz": "1-xona",
+      "name_ru": "Комната №1",
+      "type": "private_room",
+      "capacity_min": 15,
+      "capacity_max": 20,
+      "seating": [
+        "divan"
+      ],
+      "tv_inch": null,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": null,
+      "notes_uz": "Nafis naqshli devorlar, billur qandil",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-2",
+      "name_uz": "2-xona",
+      "name_ru": "Комната №2",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "xontaxta"
+      ],
+      "tv_inch": null,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": null,
+      "notes_uz": "Naqshli devorlar, milliy gilamlar, keng derazalar",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-3",
+      "name_uz": "3-xona",
+      "name_ru": "Комната №3",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "xontaxta"
+      ],
+      "tv_inch": null,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": null,
+      "notes_uz": "Naqshli devorlar, milliy gilamlar, keng derazalar",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-4",
+      "name_uz": "4-xona",
+      "name_ru": "Комната №4",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": null,
+      "tv_inch": null,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": null,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-5",
+      "name_uz": "5-xona",
+      "name_ru": "Комната №5",
+      "type": "private_room",
+      "capacity_min": null,
+      "capacity_max": null,
+      "seating": null,
+      "tv_inch": null,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": null,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": true,
+      "is_active": false
+    },
+    {
+      "code": "room-6",
+      "name_uz": "6-xona",
+      "name_ru": "Комната №6",
+      "type": "private_room",
+      "capacity_min": null,
+      "capacity_max": null,
+      "seating": null,
+      "tv_inch": null,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": null,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": true,
+      "is_active": false
+    },
+    {
+      "code": "room-7",
+      "name_uz": "7-xona",
+      "name_ru": "Комната №7",
+      "type": "private_room",
+      "capacity_min": null,
+      "capacity_max": null,
+      "seating": null,
+      "tv_inch": null,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": null,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": true,
+      "is_active": false
+    },
+    {
+      "code": "room-8",
+      "name_uz": "8-xona",
+      "name_ru": "Комната №8",
+      "type": "private_room",
+      "capacity_min": 15,
+      "capacity_max": 20,
+      "seating": null,
+      "tv_inch": 43,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": true,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-9",
+      "name_uz": "9-xona",
+      "name_ru": "VIP-комната №9",
+      "type": "vip",
+      "capacity_min": 8,
+      "capacity_max": 10,
+      "seating": [
+        "divan",
+        "stol_stul"
+      ],
+      "tv_inch": 43,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": "VIP",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-10",
+      "name_uz": "10-xona",
+      "name_ru": "VIP-комната №10",
+      "type": "vip",
+      "capacity_min": 8,
+      "capacity_max": 10,
+      "seating": null,
+      "tv_inch": 43,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": "VIP",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-11",
+      "name_uz": "11-xona",
+      "name_ru": "VIP-комната №11",
+      "type": "vip",
+      "capacity_min": 8,
+      "capacity_max": 10,
+      "seating": null,
+      "tv_inch": 43,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": "VIP",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-12",
+      "name_uz": "12-xona",
+      "name_ru": "Комната №12",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 15,
+      "seating": [
+        "divan",
+        "stol_stul"
+      ],
+      "tv_inch": 43,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": "Bezakli devorlar",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-13",
+      "name_uz": "13-xona",
+      "name_ru": "Комната №13",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "divan"
+      ],
+      "tv_inch": 32,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": "Tosh ko'rinishidagi devor bezaklari",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-14",
+      "name_uz": "14-xona",
+      "name_ru": "Комната №14",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 15,
+      "seating": [
+        "divan"
+      ],
+      "tv_inch": 43,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": "Gullar bilan bezatilgan shift",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-15",
+      "name_uz": "15-xona",
+      "name_ru": "Комната №15",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "xontaxta"
+      ],
+      "tv_inch": null,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": true,
+      "notes_uz": "Milliy ko'rpachalar, naqshinkor gilamlar",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-16",
+      "name_uz": "16-xona",
+      "name_ru": "Комната №16",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "xontaxta"
+      ],
+      "tv_inch": null,
+      "smart_tv": false,
+      "air_conditioning": null,
+      "call_button": true,
+      "notes_uz": "Milliy ko'rpachalar, naqshinkor gilamlar",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-17",
+      "name_uz": "17-xona",
+      "name_ru": "Комната №17",
+      "type": "private_room",
+      "capacity_min": 20,
+      "capacity_max": 25,
+      "seating": null,
+      "tv_inch": 43,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-18",
+      "name_uz": "18-xona",
+      "name_ru": "Комната №18",
+      "type": "private_room",
+      "capacity_min": 8,
+      "capacity_max": 10,
+      "seating": [
+        "xontaxta"
+      ],
+      "tv_inch": 32,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-19",
+      "name_uz": "19-xona",
+      "name_ru": "Комната №19",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "xontaxta"
+      ],
+      "tv_inch": 32,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-20",
+      "name_uz": "20-xona",
+      "name_ru": "Комната №20",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 15,
+      "seating": [
+        "xontaxta"
+      ],
+      "tv_inch": 32,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-21",
+      "name_uz": "21-xona",
+      "name_ru": "Комната №21",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 15,
+      "seating": [
+        "divan"
+      ],
+      "tv_inch": 43,
+      "smart_tv": true,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": "Smart TV",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-22",
+      "name_uz": "22-xona",
+      "name_ru": "Комната №22",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "xontaxta"
+      ],
+      "tv_inch": 32,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-23",
+      "name_uz": "23-xona",
+      "name_ru": "Комната №23",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "stol_stul"
+      ],
+      "tv_inch": 32,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-24",
+      "name_uz": "24-xona",
+      "name_ru": "Комната №24",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "xontaxta"
+      ],
+      "tv_inch": 32,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": null,
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    },
+    {
+      "code": "room-25",
+      "name_uz": "25-xona",
+      "name_ru": "Комната №25",
+      "type": "private_room",
+      "capacity_min": 10,
+      "capacity_max": 12,
+      "seating": [
+        "divan",
+        "stol_stul"
+      ],
+      "tv_inch": 43,
+      "smart_tv": false,
+      "air_conditioning": true,
+      "call_button": true,
+      "notes_uz": "Yog'ochsimon devor bezaklari",
+      "price_uzs": null,
+      "min_order_uzs": null,
+      "details_pending": false,
+      "is_active": true
+    }
+  ],
+  "halls": [
+    {
+      "code": "banquet-hall",
+      "name_uz": "Banket zali",
+      "type": "banquet",
+      "capacity_max": 60,
+      "seating": [
+        "divan",
+        "stol_stul"
+      ],
+      "price_uzs": null,
+      "booking_mode": "event_request"
+    },
+    {
+      "code": "main-hall",
+      "name_uz": "Umumiy ovqatlanish zali",
+      "type": "main_hall",
+      "capacity_max": 72,
+      "table_seats": 4,
+      "table_count": 18,
+      "alcohol_allowed": false,
+      "booking_mode": "table"
+    },
+    {
+      "code": "sori-hall",
+      "name_uz": "So'rili panoramali zal",
+      "type": "sori_hall",
+      "sori_count": null,
+      "capacity_max": null,
+      "details_pending": true,
+      "is_active": false,
+      "note": "Ramazon oyida so'ri bron qilinadi"
+    }
+  ],
+  "categories": [
+    {
+      "code": "suyuq",
+      "name_uz": "Suyuq taomlar",
+      "sort_order": 1
+    },
+    {
+      "code": "quyuq",
+      "name_uz": "Quyuq taomlar",
+      "sort_order": 2
+    },
+    {
+      "code": "choy_non",
+      "name_uz": "Choy, non va ichimliklar",
+      "sort_order": 3
+    },
+    {
+      "code": "qoshimcha",
+      "name_uz": "Ichimliklar va qo'shimchalar",
+      "sort_order": 4
+    },
+    {
+      "code": "salat",
+      "name_uz": "Salatlar",
+      "sort_order": 5
+    },
+    {
+      "code": "kabob",
+      "name_uz": "Kabob",
+      "sort_order": 6
+    },
+    {
+      "code": "somsa_tandir",
+      "name_uz": "Somsa va tandir taomlari",
+      "sort_order": 7
+    },
+    {
+      "code": "baliq",
+      "name_uz": "Baliq taomlari",
+      "sort_order": 8
+    },
+    {
+      "code": "zakaz",
+      "name_uz": "Zakaz (oldindan buyurtma) taomlari",
+      "sort_order": 9
+    },
+    {
+      "code": "tort",
+      "name_uz": "Shirinliklar - tortlar",
+      "sort_order": 10
+    },
+    {
+      "code": "salqin",
+      "name_uz": "Salqin va energetik ichimliklar",
+      "sort_order": 11
+    },
+    {
+      "code": "suv",
+      "name_uz": "Mineral va ichimlik suvlari",
+      "sort_order": 12
+    }
+  ],
+  "menu_items": [
+    {
+      "category": "suyuq",
+      "name_uz": "Mastava",
+      "price_uzs": null,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.7",
+          "price_uzs": 22000
+        },
+        {
+          "label": "Standart",
+          "price_uzs": 24000
+        }
+      ],
+      "needs_review": "'0.7' ma'nosini (kichik porsiya?) egasidan tasdiqlang",
+      "sort_order": 1
+    },
+    {
+      "category": "suyuq",
+      "name_uz": "Vaju",
+      "price_uzs": null,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.7",
+          "price_uzs": 26000
+        },
+        {
+          "label": "Standart",
+          "price_uzs": 28000
+        }
+      ],
+      "needs_review": "'0.7' ma'nosini (kichik porsiya?) egasidan tasdiqlang",
+      "sort_order": 2
+    },
+    {
+      "category": "suyuq",
+      "name_uz": "Ko'cha",
+      "price_uzs": null,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.7",
+          "price_uzs": 22000
+        },
+        {
+          "label": "Standart",
+          "price_uzs": 24000
+        }
+      ],
+      "needs_review": "'0.7' ma'nosini (kichik porsiya?) egasidan tasdiqlang",
+      "sort_order": 3
+    },
+    {
+      "category": "suyuq",
+      "name_uz": "Chuchvara",
+      "price_uzs": null,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.7",
+          "price_uzs": 26000
+        },
+        {
+          "label": "Standart",
+          "price_uzs": 28000
+        }
+      ],
+      "needs_review": "'0.7' ma'nosini (kichik porsiya?) egasidan tasdiqlang",
+      "sort_order": 4
+    },
+    {
+      "category": "suyuq",
+      "name_uz": "Lag'mon",
+      "price_uzs": null,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.7",
+          "price_uzs": 26000
+        },
+        {
+          "label": "Standart",
+          "price_uzs": 28000
+        }
+      ],
+      "needs_review": "'0.7' ma'nosini (kichik porsiya?) egasidan tasdiqlang",
+      "sort_order": 5
+    },
+    {
+      "category": "suyuq",
+      "name_uz": "Qaynatma sho'rva",
+      "price_uzs": 36000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 6
+    },
+    {
+      "category": "suyuq",
+      "name_uz": "Tushonka",
+      "price_uzs": 54000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 7
+    },
+    {
+      "category": "suyuq",
+      "name_uz": "Ko'za sho'rva",
+      "price_uzs": 45000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 8
+    },
+    {
+      "category": "quyuq",
+      "name_uz": "Portsiyali osh",
+      "price_uzs": null,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.7",
+          "price_uzs": 32000
+        },
+        {
+          "label": "Standart",
+          "price_uzs": 34000
+        }
+      ],
+      "needs_review": "'0.7' ma'nosini (kichik porsiya?) egasidan tasdiqlang",
+      "sort_order": 9
+    },
+    {
+      "category": "quyuq",
+      "name_uz": "Bo'yin go'sht",
+      "price_uzs": 74000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 10
+    },
+    {
+      "category": "quyuq",
+      "name_uz": "Jiz",
+      "price_uzs": 79000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 11
+    },
+    {
+      "category": "quyuq",
+      "name_uz": "Qozon kabob",
+      "price_uzs": 79000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 12
+    },
+    {
+      "category": "quyuq",
+      "name_uz": "Cho'poncha",
+      "price_uzs": 79000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 13
+    },
+    {
+      "category": "quyuq",
+      "name_uz": "Assorti",
+      "price_uzs": 85000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 14
+    },
+    {
+      "category": "quyuq",
+      "name_uz": "Bifstrogen",
+      "price_uzs": null,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.7",
+          "price_uzs": 42000
+        },
+        {
+          "label": "Standart",
+          "price_uzs": 45000
+        }
+      ],
+      "needs_review": "'0.7' ma'nosini (kichik porsiya?) egasidan tasdiqlang",
+      "sort_order": 15
+    },
+    {
+      "category": "quyuq",
+      "name_uz": "Bifshteks",
+      "price_uzs": null,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.7",
+          "price_uzs": 30000
+        },
+        {
+          "label": "Standart",
+          "price_uzs": 32000
+        }
+      ],
+      "needs_review": "'0.7' ma'nosini (kichik porsiya?) egasidan tasdiqlang",
+      "sort_order": 16
+    },
+    {
+      "category": "quyuq",
+      "name_uz": "Manti",
+      "price_uzs": 40000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 17
+    },
+    {
+      "category": "choy_non",
+      "name_uz": "Olcha kompot",
+      "price_uzs": 10000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 18
+    },
+    {
+      "category": "choy_non",
+      "name_uz": "Choy",
+      "price_uzs": 3000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 19
+    },
+    {
+      "category": "choy_non",
+      "name_uz": "Non",
+      "price_uzs": 6000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 20
+    },
+    {
+      "category": "choy_non",
+      "name_uz": "Limon choy",
+      "price_uzs": 10000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 21
+    },
+    {
+      "category": "choy_non",
+      "name_uz": "Novvot choy",
+      "price_uzs": 6000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 22
+    },
+    {
+      "category": "qoshimcha",
+      "name_uz": "Kofe",
+      "price_uzs": 3000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 23
+    },
+    {
+      "category": "qoshimcha",
+      "name_uz": "Qatiq",
+      "price_uzs": 5000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 24
+    },
+    {
+      "category": "qoshimcha",
+      "name_uz": "Karam",
+      "price_uzs": 6000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 25
+    },
+    {
+      "category": "qoshimcha",
+      "name_uz": "Pomidor sok",
+      "price_uzs": 10000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 26
+    },
+    {
+      "category": "qoshimcha",
+      "name_uz": "Meva assorti",
+      "price_uzs": 50000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 27
+    },
+    {
+      "category": "salat",
+      "name_uz": "Qizilcha salat",
+      "price_uzs": 15000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 28
+    },
+    {
+      "category": "salat",
+      "name_uz": "Shakarop",
+      "price_uzs": 15000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 29
+    },
+    {
+      "category": "salat",
+      "name_uz": "Alivie",
+      "price_uzs": 15000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 30
+    },
+    {
+      "category": "salat",
+      "name_uz": "Yog'li karam salat",
+      "price_uzs": 8000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 31
+    },
+    {
+      "category": "salat",
+      "name_uz": "Sveji",
+      "price_uzs": 8000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 32
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Qiyma",
+      "price_uzs": 15000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 33
+    },
+    {
+      "category": "kabob",
+      "name_uz": "G'ijduvon",
+      "price_uzs": 20000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 34
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Polvon qiyma",
+      "price_uzs": 20000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 35
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Mol burda",
+      "price_uzs": 27000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 36
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Qo'y burda",
+      "price_uzs": 30000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 37
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Tovuq qanot",
+      "price_uzs": 20000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 38
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Tovuq fele",
+      "price_uzs": 22000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 39
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Baliq kavkaz",
+      "price_uzs": 25000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 40
+    },
+    {
+      "category": "kabob",
+      "name_uz": "O'rama",
+      "price_uzs": 30000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 41
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Napaleon",
+      "price_uzs": 30000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 42
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Baliq steyk",
+      "price_uzs": 25000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 43
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Bon kavkaz",
+      "price_uzs": 52000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 44
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Qo'y burda kavkaz",
+      "price_uzs": 56000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 45
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Biqin",
+      "price_uzs": 60000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 46
+    },
+    {
+      "category": "kabob",
+      "name_uz": "Jigar",
+      "price_uzs": 20000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 47
+    },
+    {
+      "category": "somsa_tandir",
+      "name_uz": "Somsa (mol go'shti)",
+      "price_uzs": 10000,
+      "unit": "piece",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 48
+    },
+    {
+      "category": "somsa_tandir",
+      "name_uz": "Somsa (qo'y go'shti)",
+      "price_uzs": 12000,
+      "unit": "piece",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 49
+    },
+    {
+      "category": "somsa_tandir",
+      "name_uz": "Tandir soncha",
+      "price_uzs": 70000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "needs_review": "Nomi sayt matnida 'sonça' deb yozilgan, aniqlang",
+      "sort_order": 50
+    },
+    {
+      "category": "somsa_tandir",
+      "name_uz": "Tandir jo'ja",
+      "price_uzs": 70000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 51
+    },
+    {
+      "category": "somsa_tandir",
+      "name_uz": "Tandir go'sht (mol go'shti)",
+      "price_uzs": 110000,
+      "unit": "0.5 kg",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 52
+    },
+    {
+      "category": "baliq",
+      "name_uz": "Oq baliq",
+      "price_uzs": 40000,
+      "unit": "kg",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 53
+    },
+    {
+      "category": "baliq",
+      "name_uz": "Sazan baliq",
+      "price_uzs": 60000,
+      "unit": "kg",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 54
+    },
+    {
+      "category": "baliq",
+      "name_uz": "Oq baliq (ko'rada pishirilgan)",
+      "price_uzs": 50000,
+      "unit": "kg",
+      "requires_preorder": false,
+      "in_stock": true,
+      "needs_review": "Sayt matnida 'körada pişirilgan', aniqlang (ko'mirda?)",
+      "sort_order": 55
+    },
+    {
+      "category": "baliq",
+      "name_uz": "Sazan baliq (ko'rada pishirilgan)",
+      "price_uzs": 65000,
+      "unit": "kg",
+      "requires_preorder": false,
+      "in_stock": true,
+      "needs_review": "Sayt matnida 'körada pişirilgan', aniqlang (ko'mirda?)",
+      "sort_order": 56
+    },
+    {
+      "category": "baliq",
+      "name_uz": "Suyaksiz baliq",
+      "price_uzs": 30000,
+      "unit": "300 g",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 57
+    },
+    {
+      "category": "zakaz",
+      "name_uz": "Osh",
+      "price_uzs": null,
+      "unit": "kg",
+      "requires_preorder": true,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.5 kg",
+          "price_uzs": 250000
+        },
+        {
+          "label": "0.7 kg",
+          "price_uzs": 290000
+        },
+        {
+          "label": "1 kg",
+          "price_uzs": 340000
+        }
+      ],
+      "sort_order": 58
+    },
+    {
+      "category": "zakaz",
+      "name_uz": "Perajok (kapconka, qozon kabob)",
+      "price_uzs": 240000,
+      "unit": "kg",
+      "requires_preorder": true,
+      "in_stock": true,
+      "sort_order": 59
+    },
+    {
+      "category": "zakaz",
+      "name_uz": "Dimlama",
+      "price_uzs": 240000,
+      "unit": "kg",
+      "requires_preorder": true,
+      "in_stock": true,
+      "sort_order": 60
+    },
+    {
+      "category": "zakaz",
+      "name_uz": "Zakaz assorti",
+      "price_uzs": null,
+      "unit": "portion",
+      "requires_preorder": true,
+      "in_stock": true,
+      "price_on_request": true,
+      "needs_review": "Saytda 'Zakaz assorti' ikki marta va 'Assorti' yana bir marta narxsiz kiritilgan; bittasiga birlashtirildi",
+      "sort_order": 61
+    },
+    {
+      "category": "zakaz",
+      "name_uz": "Zakaz sho'rva",
+      "price_uzs": 225000,
+      "unit": "kg",
+      "requires_preorder": true,
+      "in_stock": true,
+      "sort_order": 62
+    },
+    {
+      "category": "zakaz",
+      "name_uz": "Mushak qozon kabob",
+      "price_uzs": 270000,
+      "unit": "kg",
+      "requires_preorder": true,
+      "in_stock": true,
+      "sort_order": 63
+    },
+    {
+      "category": "tort",
+      "name_uz": "Apelsinli",
+      "price_uzs": 14000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 64
+    },
+    {
+      "category": "tort",
+      "name_uz": "Bananli",
+      "price_uzs": 14000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 65
+    },
+    {
+      "category": "tort",
+      "name_uz": "Snikers",
+      "price_uzs": 14000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 66
+    },
+    {
+      "category": "tort",
+      "name_uz": "Snijinka",
+      "price_uzs": 13000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 67
+    },
+    {
+      "category": "tort",
+      "name_uz": "Fransuzki",
+      "price_uzs": 14000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 68
+    },
+    {
+      "category": "tort",
+      "name_uz": "Medavik",
+      "price_uzs": 16000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 69
+    },
+    {
+      "category": "tort",
+      "name_uz": "Babochka",
+      "price_uzs": 14000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 70
+    },
+    {
+      "category": "tort",
+      "name_uz": "Napoleon",
+      "price_uzs": 16000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 71
+    },
+    {
+      "category": "tort",
+      "name_uz": "Tarnado",
+      "price_uzs": 20000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 72
+    },
+    {
+      "category": "tort",
+      "name_uz": "Defchonka",
+      "price_uzs": 14000,
+      "unit": "portion",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 73
+    },
+    {
+      "category": "salqin",
+      "name_uz": "Pepsi",
+      "price_uzs": null,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "1 l",
+          "price_uzs": 13000
+        },
+        {
+          "label": "1.5 l",
+          "price_uzs": 16000
+        },
+        {
+          "label": "2 l",
+          "price_uzs": 20000
+        }
+      ],
+      "sort_order": 74
+    },
+    {
+      "category": "salqin",
+      "name_uz": "Cola",
+      "price_uzs": null,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "1 l",
+          "price_uzs": 13000
+        },
+        {
+          "label": "1.5 l",
+          "price_uzs": 16000
+        },
+        {
+          "label": "2 l",
+          "price_uzs": 20000
+        }
+      ],
+      "sort_order": 75
+    },
+    {
+      "category": "salqin",
+      "name_uz": "Fanta",
+      "price_uzs": null,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "1 l",
+          "price_uzs": 13000
+        },
+        {
+          "label": "1.5 l",
+          "price_uzs": 16000
+        },
+        {
+          "label": "2 l",
+          "price_uzs": 20000
+        }
+      ],
+      "sort_order": 76
+    },
+    {
+      "category": "salqin",
+      "name_uz": "Flash",
+      "price_uzs": 12000,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 77
+    },
+    {
+      "category": "salqin",
+      "name_uz": "Gorilla",
+      "price_uzs": 13000,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 78
+    },
+    {
+      "category": "salqin",
+      "name_uz": "Ark Tea",
+      "price_uzs": 11000,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 79
+    },
+    {
+      "category": "salqin",
+      "name_uz": "Adrenalin Rush",
+      "price_uzs": 16000,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 80
+    },
+    {
+      "category": "salqin",
+      "name_uz": "Dena",
+      "price_uzs": 15000,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 81
+    },
+    {
+      "category": "salqin",
+      "name_uz": "Silver 0.5 l",
+      "price_uzs": 3000,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 82
+    },
+    {
+      "category": "suv",
+      "name_uz": "Chortoq",
+      "price_uzs": null,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "variants": [
+        {
+          "label": "0.25 l",
+          "price_uzs": 8000
+        },
+        {
+          "label": "0.33 l",
+          "price_uzs": 10000
+        },
+        {
+          "label": "0.5 l",
+          "price_uzs": 12000
+        },
+        {
+          "label": "0.75 l",
+          "price_uzs": 15000
+        }
+      ],
+      "sort_order": 83
+    },
+    {
+      "category": "suv",
+      "name_uz": "Silver Water 1 l",
+      "price_uzs": 5000,
+      "unit": "bottle",
+      "requires_preorder": false,
+      "in_stock": true,
+      "sort_order": 84
+    }
+  ]
+}

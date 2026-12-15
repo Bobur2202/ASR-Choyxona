@@ -1,0 +1,23 @@
+{
+  "name": "@asr/shared",
+  "version": "0.1.0",
+  "private": true,
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts",
+    "./api": "./src/generated/api.ts",
+    "./constants": "./src/constants.ts"
+  },
+  "scripts": {
+    "gen:types": "openapi-typescript ./openapi.json -o ./src/generated/api.ts",
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "openapi-typescript": "^7.4.4",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}

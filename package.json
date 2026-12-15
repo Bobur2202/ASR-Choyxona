@@ -1,0 +1,22 @@
+{
+  "name": "asr-choyxonasi",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ASR Choyxonasi — Bron + Pre-order + QR zakaz + Admin ecosystem",
+  "workspaces": [
+    "apps/web",
+    "packages/shared",
+    "packages/ui"
+  ],
+  "scripts": {
+    "dev:web": "npm --workspace=@asr/web run dev",
+    "build": "npm --workspace=@asr/shared run build && npm --workspace=@asr/ui run build && npm --workspace=@asr/web run build",
+    "lint": "npm --workspace=@asr/web run lint",
+    "typecheck": "npm --workspace=@asr/shared run typecheck && npm --workspace=@asr/ui run typecheck && npm --workspace=@asr/web run typecheck",
+    "test": "npm --workspace=@asr/shared run test && npm --workspace=@asr/web run test"
+  },
+  "engines": {
+    "node": ">=20.0.0",
+    "npm": ">=10.0.0"
+  }
+}
