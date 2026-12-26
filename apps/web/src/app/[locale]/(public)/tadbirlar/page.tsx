@@ -1,8 +1,16 @@
 import { pickLocalizedText } from "@asr/shared";
-import { Badge, Card, CardContent, CardHeader, CardTitle } from "@asr/ui";
+import {
+  Badge,
+  Card,
+  CardContent,
+  CardHeader,
+  CardTitle,
+  MediaPlaceholder,
+} from "@asr/ui";
 import { Users } from "lucide-react";
 import type { Metadata } from "next";
 import { getTranslations, setRequestLocale } from "next-intl/server";
+import Image from "next/image";
 import { EventRequestForm } from "@/components/shared/event-request-form";
 import { JsonLd } from "@/components/shared/json-ld";
 import { Link } from "@/i18n/navigation";
@@ -34,9 +42,10 @@ export default async function PublicEventsPage({
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const [tWeb, tTmaFlow, spaces] = await Promise.all([
+  const [tWeb, tTmaFlow, tCommon, spaces] = await Promise.all([
     getTranslations({ locale, namespace: "web" }),
     getTranslations({ locale, namespace: "tmaFlow" }),
+    getTranslations({ locale, namespace: "common" }),
     getPublicSpacesServer(),
   ]);
 
@@ -73,8 +82,28 @@ export default async function PublicEventsPage({
                 ru: sp.name_ru,
                 en: sp.name_en,
               }) ?? sp.name_uz;
+            const imageUrl = sp.media?.[0]?.url ?? null;
             return (
-              <Card key={sp.id}>
+              <Card key={sp.id} className="overflow-hidden">
+                <div className="p-3 pb-0">
+                  {imageUrl ? (
+                    <div className="relative h-44 w-full overflow-hidden rounded-md bg-muted">
+                      <Image
+                        src={imageUrl}
+                        alt={name}
+                        fill
+                        sizes="(max-width: 768px) 100vw, 33vw"
+                        className="object-cover"
+                      />
+                    </div>
+                  ) : (
+                    <MediaPlaceholder
+                      title={tCommon("mediaPlaceholderTitle")}
+                      hint={tCommon("mediaPlaceholderHint")}
+                      className="h-44 min-h-0"
+                    />
+                  )}
+                </div>
                 <CardHeader className="pb-2">
                   <div className="flex items-center justify-between">
                     <Badge variant="accent">

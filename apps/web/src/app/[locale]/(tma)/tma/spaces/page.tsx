@@ -27,19 +27,8 @@ import {
   fetchSpacesAvailability,
   fetchVenueSettings,
 } from "@/lib/api-client";
+import { buildOperatingTimeOptions } from "@/lib/tma-space-helpers";
 import { useTelegram } from "@/providers/telegram-provider";
-
-const TIME_OPTIONS = [
-  "",
-  "08:00",
-  "10:00",
-  "12:00",
-  "13:00",
-  "15:00",
-  "18:00",
-  "19:00",
-  "20:00",
-];
 
 function formatDateTodayTashkent(): string {
   return new Intl.DateTimeFormat("en-CA", {
@@ -108,6 +97,15 @@ export default function TmaSpacesPage() {
     return map;
   }, [publicSpacesQuery.data]);
 
+  const timeOptions = useMemo(
+    () =>
+      buildOperatingTimeOptions(
+        venueQuery.data?.work_start,
+        venueQuery.data?.work_end,
+      ),
+    [venueQuery.data?.work_start, venueQuery.data?.work_end],
+  );
+
   const handleOpenSpace = (space: SpaceAvailability) => {
     hapticImpact("light");
     const params = new URLSearchParams({ date, guests: String(guests) });
@@ -139,7 +137,7 @@ export default function TmaSpacesPage() {
                 className="min-h-[44px] w-full rounded-md border border-border bg-background px-3 text-sm"
               >
                 <option value="">{t("anyTimeOption")}</option>
-                {TIME_OPTIONS.filter(Boolean).map((opt) => (
+                {timeOptions.filter(Boolean).map((opt) => (
                   <option key={opt} value={opt}>
                     {opt}
                   </option>

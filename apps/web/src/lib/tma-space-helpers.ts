@@ -19,3 +19,21 @@ export function filterBookableSpaces<
 >(spaces: readonly T[]): T[] {
   return spaces.filter(isSpaceBookable);
 }
+
+/**
+ * Build hourly time filter options from venue operating hours (default 07:00–22:00).
+ */
+export function buildOperatingTimeOptions(
+  workStart?: string | null,
+  workEnd?: string | null,
+): string[] {
+  const startH = Number((workStart || "07:00").split(":")[0]);
+  const endH = Number((workEnd || "23:00").split(":")[0]);
+  const minH = Number.isFinite(startH) && startH >= 0 && startH < 24 ? startH : 7;
+  const maxH = Number.isFinite(endH) && endH > minH && endH <= 24 ? endH : 23;
+  const list: string[] = [""];
+  for (let h = minH; h < maxH; h += 1) {
+    list.push(`${String(h).padStart(2, "0")}:00`);
+  }
+  return list;
+}

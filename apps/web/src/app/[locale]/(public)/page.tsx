@@ -226,7 +226,7 @@ export default async function PublicHomePage({
           </div>
 
           <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-            {spaces.slice(0, 6).map((sp) => {
+            {spaces.slice(0, 6).map((sp, idx) => {
               const spName =
                 pickLocalizedText(locale, {
                   uz: sp.name_uz,
@@ -243,6 +243,7 @@ export default async function PublicHomePage({
                           src={cover}
                           alt={spName}
                           fill
+                          priority={idx === 0}
                           sizes="(max-width: 768px) 100vw, 33vw"
                           className="object-cover"
                         />
@@ -328,11 +329,15 @@ export default async function PublicHomePage({
                 <Card key={item.id} className="flex flex-col justify-between overflow-hidden p-4">
                   <div className="space-y-1.5">
                     {item.image_url ? (
-                      <img
-                        src={item.image_url}
-                        alt={itemName}
-                        className="mb-2 h-32 w-full rounded-md object-cover"
-                      />
+                      <div className="relative mb-2 h-32 w-full overflow-hidden rounded-md bg-muted">
+                        <Image
+                          src={item.image_url}
+                          alt={itemName}
+                          fill
+                          sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 25vw"
+                          className="object-cover"
+                        />
+                      </div>
                     ) : null}
                     <div className="flex items-center justify-between gap-1">
                       <Badge variant="accent" className="gap-1">

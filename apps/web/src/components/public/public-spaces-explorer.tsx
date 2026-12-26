@@ -29,19 +29,7 @@ import {
 import { useRouter } from "@/i18n/navigation";
 import { todayTashkentIso } from "@/lib/admin-utils";
 import { fetchSpacesAvailability, fetchVenueSettings } from "@/lib/api-client";
-
-const TIME_OPTIONS = [
-  "",
-  "08:00",
-  "10:00",
-  "12:00",
-  "14:00",
-  "16:00",
-  "18:00",
-  "19:00",
-  "20:00",
-  "21:00",
-];
+import { buildOperatingTimeOptions } from "@/lib/tma-space-helpers";
 
 export function PublicSpacesExplorer({
   initialSpaces,
@@ -67,6 +55,15 @@ export function PublicSpacesExplorer({
     queryKey: ["venue-settings"],
     queryFn: fetchVenueSettings,
   });
+
+  const timeOptions = useMemo(
+    () =>
+      buildOperatingTimeOptions(
+        venueQuery.data?.work_start,
+        venueQuery.data?.work_end,
+      ),
+    [venueQuery.data?.work_start, venueQuery.data?.work_end],
+  );
 
   const availQuery = useQuery({
     queryKey: [
@@ -129,7 +126,7 @@ export function PublicSpacesExplorer({
                 onChange={(e) => setTime(e.target.value)}
                 className="min-h-[44px] rounded-md border border-border bg-card px-3 text-sm"
               >
-                {TIME_OPTIONS.map((opt) => (
+                {timeOptions.map((opt) => (
                   <option key={opt || "any"} value={opt}>
                     {opt || t("anyTimeOption")}
                   </option>

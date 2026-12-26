@@ -46,17 +46,10 @@ const nextConfig: NextConfig = {
       process.env.NEXT_PUBLIC_API_URL ||
       "http://localhost:8000"
     ).replace(/\/+$/, "");
-    const mediaTarget = (
-      process.env.S3_ENDPOINT_URL || "http://localhost:9000"
-    ).replace(/\/+$/, "");
     return [
       {
         source: "/api/v1/:path*",
         destination: `${apiTarget}/api/v1/:path*`,
-      },
-      {
-        source: "/asr-media/:path*",
-        destination: `${mediaTarget}/asr-media/:path*`,
       },
     ];
   },

@@ -19,12 +19,11 @@ import {
 import { useQuery } from "@tanstack/react-query";
 import { Ban, Bell, Snowflake, Tv, Users } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
-import Image from "next/image";
 import { useSearchParams } from "next/navigation";
 import { Suspense, useMemo, useState } from "react";
 import { EventRequestForm } from "@/components/shared/event-request-form";
 import { InfoOnlyHallCard } from "@/components/shared/info-only-hall-card";
-import { MediaPlaceholder } from "@/components/shared/media-placeholder";
+import { SpaceGallery } from "@/components/shared/space-gallery";
 import { LoadingPanel } from "@/components/shared/state-panels";
 import { useRouter } from "@/i18n/navigation";
 import { todayTashkentIso } from "@/lib/admin-utils";
@@ -108,27 +107,7 @@ function SpaceDetailInner({
           <CardTitle className="font-display text-2xl sm:text-3xl">{name}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-5">
-          {mediaList.length > 0 ? (
-            <div className="grid gap-3 sm:grid-cols-2">
-              {mediaList.map((m, idx) => (
-                <div
-                  key={m.id}
-                  className="relative h-56 w-full overflow-hidden rounded-lg border border-border"
-                >
-                  <Image
-                    src={m.url}
-                    alt={`${name} #${idx + 1}`}
-                    fill
-                    priority={idx === 0}
-                    sizes="(max-width: 768px) 100vw, 50vw"
-                    className="object-cover"
-                  />
-                </div>
-              ))}
-            </div>
-          ) : (
-            <MediaPlaceholder className="h-56" />
-          )}
+          <SpaceGallery media={mediaList} altPrefix={name} />
 
           {notes ? <p className="text-sm text-muted-foreground">{notes}</p> : null}
 

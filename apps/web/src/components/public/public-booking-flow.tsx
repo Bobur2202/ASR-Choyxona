@@ -30,7 +30,7 @@ import { PhoneVerifyCard } from "@/components/shared/phone-verify-card";
 import { ErrorStatePanel, LoadingPanel } from "@/components/shared/state-panels";
 import { Link } from "@/i18n/navigation";
 import { todayTashkentIso } from "@/lib/admin-utils";
-import { createBooking, fetchSpacesAvailability } from "@/lib/api-client";
+import { createBooking, fetchPublicSpaces, fetchSpacesAvailability } from "@/lib/api-client";
 import { useAuth } from "@/providers/auth-provider";
 
 const BOOK_HOURS = [
@@ -91,6 +91,19 @@ function BookingFlowInner({
     queryKey: ["web-book-avail", date, time, guests],
     queryFn: () => fetchSpacesAvailability({ date, time, guests }),
   });
+
+  const publicSpacesQuery = useQuery({
+    queryKey: ["public-spaces-all"],
+    queryFn: fetchPublicSpaces,
+  });
+
+  const spaceImageByCode = useMemo(() => {
+    const map = new Map<string, string | null>();
+    for (const sp of publicSpacesQuery.data ?? []) {
+      map.set(sp.code, sp.media?.[0]?.url ?? null);
+    }
+    return map;
+  }, [publicSpacesQuery.data]);
 
   const bookableSpaces = useMemo(
     () =>
@@ -286,6 +299,7 @@ function BookingFlowInner({
                     space={{
                       name: spName,
                       typeLabel: tFlow(`spaceTypes.${sp.type}`),
+                      imageUrl: spaceImageByCode.get(sp.code) ?? null,
                       capacityMin: sp.capacity_min,
                       capacityMax: sp.capacity_max,
                       tvInch: sp.tv_inch,

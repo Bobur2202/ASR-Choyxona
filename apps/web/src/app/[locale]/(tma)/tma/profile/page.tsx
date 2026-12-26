@@ -15,7 +15,6 @@ import { useQuery, useQueryClient } from "@tanstack/react-query";
 import { UserCheck } from "lucide-react";
 import { useTranslations } from "next-intl";
 import { useState } from "react";
-import { LanguageSwitcher } from "@/components/shared/language-switcher";
 import { PhoneVerifyCard } from "@/components/shared/phone-verify-card";
 import {
   EmptyStatePanel,
@@ -88,17 +87,16 @@ export default function TmaProfilePage() {
             {user?.full_name ?? t("guestProfileTitle")}
           </CardTitle>
         </CardHeader>
-        <CardContent className="space-y-3">
-          {user?.phone ? (
+        {user?.phone ? (
+          <CardContent>
             <div className="flex items-center gap-2 text-xs">
               <span className="font-semibold tabular-nums">{user.phone}</span>
               {user.phone_verified ? (
                 <Badge variant="default">{t("verifiedBadge")}</Badge>
               ) : null}
             </div>
-          ) : null}
-          <LanguageSwitcher />
-        </CardContent>
+          </CardContent>
+        ) : null}
       </Card>
 
       {!accessToken || !user?.phone_verified ? <PhoneVerifyCard /> : null}

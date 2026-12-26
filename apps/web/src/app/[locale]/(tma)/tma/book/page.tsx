@@ -32,6 +32,7 @@ import { ErrorStatePanel, LoadingPanel } from "@/components/shared/state-panels"
 import { Link } from "@/i18n/navigation";
 import {
   createBooking,
+  fetchPublicSpaces,
   fetchSpacesAvailability,
   fetchVenueSettings,
 } from "@/lib/api-client";
@@ -105,6 +106,19 @@ function TmaBookContent() {
     queryKey: ["spaces-availability", date, time, guests],
     queryFn: () => fetchSpacesAvailability({ date, time, guests }),
   });
+
+  const publicSpacesQuery = useQuery({
+    queryKey: ["public-spaces-all"],
+    queryFn: fetchPublicSpaces,
+  });
+
+  const spaceImageByCode = useMemo(() => {
+    const map = new Map<string, string | null>();
+    for (const sp of publicSpacesQuery.data ?? []) {
+      map.set(sp.code, sp.media?.[0]?.url ?? null);
+    }
+    return map;
+  }, [publicSpacesQuery.data]);
 
   const bookableSpaces = useMemo(
     () => filterBookableSpaces(availQuery.data ?? []),
@@ -323,6 +337,7 @@ function TmaBookContent() {
                     space={{
                       name,
                       typeLabel: t(`spaceTypes.${sp.type}`),
+                      imageUrl: spaceImageByCode.get(sp.code) ?? null,
                       capacityMin: sp.capacity_min,
                       capacityMax: sp.capacity_max,
                       tvInch: sp.tv_inch,

@@ -4,10 +4,12 @@ import { useTranslations } from "next-intl";
 import type { ReactNode } from "react";
 import { LanguageSwitcher } from "@/components/shared/language-switcher";
 import { TmaBottomNav } from "@/components/shared/tma-bottom-nav";
-import { Link } from "@/i18n/navigation";
+import { Link, usePathname } from "@/i18n/navigation";
 
 export default function TmaLayout({ children }: { children: ReactNode }) {
   const t = useTranslations("tma");
+  const pathname = usePathname();
+  const isHome = pathname === "/tma" || pathname === "/tma/";
 
   return (
     <div className="px-4 pt-3 pb-24">
@@ -20,7 +22,7 @@ export default function TmaLayout({ children }: { children: ReactNode }) {
             {t("subtitle")}
           </p>
         </Link>
-        <LanguageSwitcher compact />
+        {isHome ? <LanguageSwitcher compact /> : null}
       </header>
       {children}
       <TmaBottomNav />

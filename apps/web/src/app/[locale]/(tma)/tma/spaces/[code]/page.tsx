@@ -8,17 +8,17 @@ import {
   CardContent,
   CardHeader,
   CardTitle,
-  MediaPlaceholder,
   TimeSlotGrid,
   type TimeSlotItem,
 } from "@asr/ui";
 import { useQuery } from "@tanstack/react-query";
-import { Ban, Bell, Snowflake, Tv, Users } from "lucide-react";
+import { ArrowLeft, Ban, Bell, Snowflake, Tv, Users } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 import { useParams, useSearchParams } from "next/navigation";
 import { Suspense, useCallback, useMemo, useState } from "react";
 import { EventRequestForm } from "@/components/shared/event-request-form";
 import { InfoOnlyHallCard } from "@/components/shared/info-only-hall-card";
+import { SpaceGallery } from "@/components/shared/space-gallery";
 import {
   EmptyStatePanel,
   ErrorStatePanel,
@@ -145,6 +145,25 @@ function TmaSpaceDetailContent() {
 
   return (
     <div className="space-y-4">
+      <div>
+        <Button
+          type="button"
+          variant="ghost"
+          size="sm"
+          onClick={() => {
+            hapticImpact("light");
+            if (typeof window !== "undefined" && window.history.length > 1) {
+              router.back();
+            } else {
+              router.push("/tma/spaces");
+            }
+          }}
+          className="-ml-2 min-h-[44px] gap-1.5 text-muted-foreground hover:text-foreground"
+        >
+          <ArrowLeft className="h-4 w-4" aria-hidden="true" />
+          {t("prevStepBtn")}
+        </Button>
+      </div>
       <Card>
         <CardHeader className="space-y-2">
           <div className="flex flex-wrap items-center gap-2">
@@ -159,9 +178,11 @@ function TmaSpaceDetailContent() {
           <CardTitle className="text-xl">{name}</CardTitle>
         </CardHeader>
         <CardContent className="space-y-4">
-          <MediaPlaceholder
-            title={tCommon("mediaPlaceholderTitle")}
-            hint={tCommon("mediaPlaceholderHint")}
+          <SpaceGallery
+            media={space.media ?? []}
+            altPrefix={name}
+            placeholderTitle={tCommon("mediaPlaceholderTitle")}
+            placeholderHint={tCommon("mediaPlaceholderHint")}
           />
 
           {notes ? (
